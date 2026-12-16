@@ -1,21 +1,15 @@
 # MyLabelme
 
-基于 [Labelme 6.3.1](https://github.com/wkentaro/labelme/tree/v6.3.1) 的定制版，用于视频抽帧后的行人和非机动车目标标注。桌面程序显示名称为 Labelme，Conda 环境名称为 mylabelme。
+**非官方修改版**，由 lost999tt 基于 Kentaro Wada 及贡献者的 [Labelme 6.3.1](https://github.com/wkentaro/labelme/tree/v6.3.1) 修改，用于视频抽帧后的行人和非机动车标注。原作版权归原作者及相应权利人所有。项目与上游无官方隶属关系。
 
-本仓库保存实际使用的定制源码、依赖版本及恢复配置。完整 Windows x64 Conda 环境位于 [Releases](https://github.com/lost999tt/mylabelme/releases)。当前备份日期为 2026-11-26。
+- 2026-11-26 公开定制版，修改了框选编辑、跨帧同步、插值和显示操作，详见下方功能列表。
+- 2026-12-16 更新应用名称、关于窗口、版本标识和许可资料。Python 包名仍为 labelme。
 
-## 恢复完整环境
+本项目依据 [GPL-3.0-only](LICENSE) 发布，在适用法律允许的范围内不提供担保。见[第三方许可和源码索引](THIRD_PARTY.md)。
 
-1. 从 Releases 下载 mylabelme-conda-win64.zip，完整解压到 %USERPROFILE%\.conda\envs\mylabelme。目标目录应为空。
-2. 在 Anaconda Prompt 中执行以下命令完成路径修复并启动。
+## 历史环境
 
-    conda activate mylabelme
-    conda-unpack
-    python -m labelme
-
-此压缩包包含 Python 3.10、实际安装的全部依赖以及定制 Labelme，适用平台为 Windows x64。首次解压到新目录后运行一次 conda-unpack。已修复路径的环境再次换目录时，应从原始压缩包重新解压。
-
-mylabelmerc.example.yaml 提供快捷键和预设标签配置。可将需要的条目合并到用户目录下的 .mylabelmerc。程序会按首次启动的默认值初始化窗口、显隐和其他界面状态。
+[2026-11-26 Windows 备份](https://github.com/lost999tt/mylabelme/releases/tag/mylabelme-2026.11.26) 对应[旧版源码](https://github.com/lost999tt/mylabelme/tree/5775c2b56918bd5bcc746779609a02f48ccfd64c)，仍显示 Labelme。新版请按下节从源码安装。
 
 ## 从源码安装
 

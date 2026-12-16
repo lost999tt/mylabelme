@@ -365,7 +365,9 @@ class MainWindow(QtWidgets.QMainWindow):
 <h3>{__appname__}</h3>
 <p>Image Polygonal Annotation with Python</p>
 <p>Version: {__version__}</p>
-<p>Author: Kentaro Wada</p>
+<p>基于 Labelme 6.3.1 · 原作者 Kentaro Wada</p>
+<p>非官方修改版 · lost999tt · 2026-12-16</p>
+<p>GPL-3.0-only · 不提供担保 · <a href="https://github.com/lost999tt/mylabelme">定制源码及许可</a></p>
 <p>
     <a href="https://labelme.io">Homepage</a> |
     <a href="https://labelme.io/docs">Documentation</a> |
